@@ -9,4 +9,4 @@ Welcome to the GXAudioVisualisation wiki!
 2. Open up Blender and go to the User Preferences window, then select the Addons tab
 3. Click Install from file
 ![](https://github.com/the-duck/GXAudioVisualisation/blob/master/wiki/4.png)
-4. Learn how to use it!
+4. Learn [how to use](https://github.com/the-duck/GXAudioVisualisation/wiki/How-to-use-GxAV) it!
